@@ -1,6 +1,7 @@
 # AI Solution Design for Retail Business Problem
 
 ## Task 1: Choose a business domain
+I chose Retail domain for this exercise.
 
 ## Task 2: Define the Business Problem
 
